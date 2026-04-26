@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Platform Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header" id="logo-link" style="cursor: pointer;">
+                <div class="logo-icon">
+                    <i data-lucide="gamepad-2"></i>
+                </div>
+                <h2>G-Admin</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-view="dashboard">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" data-view="store">
+                    <i data-lucide="shopping-bag"></i>
+                    <span>Store</span>
+                </a>
+                <a href="#" class="nav-item" data-view="my-games">
+                    <i data-lucide="library"></i>
+                    <span>My Games</span>
+                </a>
+                <a href="#" class="nav-item" data-view="players">
+                    <i data-lucide="users"></i>
+                    <span>Community</span>
+                </a>
+                <a href="#" class="nav-item" data-view="friends">
+                    <i data-lucide="user-plus"></i>
+                    <span>Friends</span>
+                </a>
+                <a href="#" class="nav-item" data-view="leaderboard">
+                    <i data-lucide="trophy"></i>
+                    <span>Leaderboard</span>
+                </a>
+                <a href="#" class="nav-item" data-view="servers">
+                    <i data-lucide="server"></i>
+                    <span>Servers</span>
+                </a>
+                <a href="#" class="nav-item" data-view="settings">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </a>
+                <a href="#" class="nav-item" data-view="profile">
+                    <i data-lucide="user"></i>
+                    <span>Profile</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <div class="header-search" style="visibility: hidden;">
+                    <!-- Removed search bar -->
+                </div>
+                <div class="header-actions" style="display: flex; flex-direction: row; align-items: center; gap: 20px;">
+                    <div class="wallet-info" id="wallet-btn" style="cursor: pointer;">
+                        <i data-lucide="wallet"></i>
+                        <span id="wallet-balance">$0.00</span>
+                    </div>
+                    <div class="action-icon" id="notification-btn" style="cursor: pointer;">
+                        <i data-lucide="bell"></i>
+                        <span class="badge"></span>
+                    </div>
+                    <div class="user-profile" id="user-profile-btn" style="cursor: pointer;">
+                        <div class="avatar" id="user-avatar">?</div>
+                        <span id="user-name">Guest</span>
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-area" id="main-view">
+                <!-- Content will be injected here by main.js -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Auth Overlay -->
+    <div id="auth-overlay" class="overlay active">
+        <div class="auth-card">
+            <div id="login-form" style="display: none;">
+                <h2>Welcome Back</h2>
+                <p>Login to your gaming account</p>
+                <div class="form-group">
+                    <label>Email or Nickname</label>
+                    <input type="text" id="login-identifier" placeholder="Enter email or username">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="login-password" placeholder="••••••••">
+                </div>
+                <button class="btn btn-primary w-100" id="do-login">Login</button>
+                <p class="auth-switch">Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+            </div>
+            <div id="signup-form" style="display: block;">
+                <h2>Create Account</h2>
+                <p>Join the ultimate gaming platform</p>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" id="reg-fname" placeholder="John">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" id="reg-lname" placeholder="Doe">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Nickname</label>
+                    <input type="text" id="reg-nick" placeholder="GamerX">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="reg-email" placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="text" id="reg-phone" placeholder="+123456789">
+                </div>
+                <div class="form-group">
+                    <label>Country</label>
+                    <input type="text" id="reg-country" placeholder="United States">
+                </div>
+                <div class="form-group">
+                    <label>Preferred Server</label>
+                    <select id="reg-server">
+                        <option value="1">US-East-1</option>
+                        <option value="2">EU-West-1</option>
+                        <option value="3">Asia-Tokyo</option>
+                        <option value="4">ME-Dubai</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="reg-pass" placeholder="••••••••">
+                </div>
+                <button class="btn btn-primary w-100" id="do-signup">Create Account</button>
+                <p class="auth-switch">Already have an account? <a href="#" id="show-login">Login</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Container -->
+    <div id="modal-overlay" class="overlay">
+        <div class="modal-content" id="modal-body"></div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>

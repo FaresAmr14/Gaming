@@ -1,0 +1,540 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "Ahmed123",
+      "firstName": "Ahmed",
+      "lastName": "Ali",
+      "country": "Egypt",
+      "joinDate": "2024-01-10",
+      "email": "ahmed123@gmail.com",
+      "phone": "01012345678",
+      "password": "password123",
+      "wallet": 1000,
+      "friends": [
+        2,
+        3
+      ],
+      "purchasedGames": [
+        1
+      ],
+      "totalScore": 1510,
+      "unlockedAchievements": [
+        {
+          "achievementId": 1,
+          "gameId": 1
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": 2,
+      "username": "SaraGamer",
+      "firstName": "Sara",
+      "lastName": "Khalid",
+      "country": "UAE",
+      "joinDate": "2024-02-15",
+      "email": "saraGamer@gmail.com",
+      "phone": "01123456789",
+      "password": "password123",
+      "wallet": 1000,
+      "friends": [
+        1,
+        4
+      ],
+      "purchasedGames": [
+        2
+      ],
+      "totalScore": 2020,
+      "unlockedAchievements": [
+        {
+          "achievementId": 2,
+          "gameId": 2
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": 3,
+      "username": "OmarPro",
+      "firstName": "Omar",
+      "lastName": "Hassan",
+      "country": "Saudi Arabia",
+      "joinDate": "2024-03-01",
+      "email": "omarPro@gmail.com",
+      "phone": "01234567890",
+      "password": "password123",
+      "wallet": 1000,
+      "friends": [
+        1,
+        5
+      ],
+      "purchasedGames": [
+        3
+      ],
+      "totalScore": 1430,
+      "unlockedAchievements": [
+        {
+          "achievementId": 3,
+          "gameId": 3
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": 4,
+      "username": "LinaX",
+      "firstName": "Lina",
+      "lastName": "Mohamed",
+      "country": "Jordan",
+      "joinDate": "2024-03-20",
+      "email": "linaX@gmail.com",
+      "phone": "01098765432",
+      "password": "password123",
+      "wallet": 1000,
+      "friends": [
+        2,
+        6
+      ],
+      "purchasedGames": [
+        4
+      ],
+      "totalScore": 2250,
+      "unlockedAchievements": [
+        {
+          "achievementId": 4,
+          "gameId": 4
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": 5,
+      "username": "KhaledDev",
+      "firstName": "Khaled",
+      "lastName": "Farid",
+      "country": "Egypt",
+      "joinDate": "2024-04-05",
+      "email": "khaledDev@gmail.com",
+      "phone": "01187654321",
+      "password": "password123",
+      "wallet": 1000,
+      "friends": [
+        3,
+        7
+      ],
+      "purchasedGames": [
+        5
+      ],
+      "totalScore": 3040,
+      "unlockedAchievements": [
+        {
+          "achievementId": 5,
+          "gameId": 5
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": 6,
+      "username": "MonaGamer",
+      "firstName": "Mona",
+      "lastName": "Samir",
+      "country": "Egypt",
+      "joinDate": "2024-04-10",
+      "email": "monaY@gmail.com",
+      "phone": "01211223344",
+      "password": "password123",
+      "wallet": 1000,
+      "friends": [
+        4,
+        8
+      ],
+      "purchasedGames": [
+        6
+      ],
+      "totalScore": 1810,
+      "unlockedAchievements": [
+        {
+          "achievementId": 1,
+          "gameId": 1
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": 7,
+      "username": "AliX",
+      "firstName": "Ali",
+      "lastName": "Tamer",
+      "country": "UAE",
+      "joinDate": "2024-04-12",
+      "email": "aliH@gmail.com",
+      "phone": "01099887766",
+      "password": "password123",
+      "wallet": 1000,
+      "friends": [
+        5,
+        1
+      ],
+      "purchasedGames": [
+        7
+      ],
+      "totalScore": 2520,
+      "unlockedAchievements": [
+        {
+          "achievementId": 2,
+          "gameId": 2
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": 8,
+      "username": "NadaY",
+      "firstName": "Nada",
+      "lastName": "Fathi",
+      "country": "Jordan",
+      "joinDate": "2024-04-15",
+      "email": "nohaF@gmail.com",
+      "phone": "01123456789",
+      "password": "password123",
+      "wallet": 1000,
+      "friends": [
+        6
+      ],
+      "purchasedGames": [
+        8
+      ],
+      "totalScore": 2730,
+      "unlockedAchievements": [
+        {
+          "achievementId": 3,
+          "gameId": 3
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "firstName": "Tester",
+      "lastName": "User",
+      "username": "Tester123",
+      "email": "tester@example.com",
+      "phone": "123456789",
+      "country": "Egypt",
+      "password": "password123",
+      "server": "1",
+      "wallet": 1000,
+      "friends": [],
+      "purchasedGames": [],
+      "unlockedAchievements": [],
+      "notifications": [],
+      "totalScore": 0,
+      "joinDate": "2026-04-26",
+      "id": 9,
+      "lastActive": 1777231172465
+    },
+    {
+      "firstName": "fares",
+      "lastName": "fares",
+      "username": "fares",
+      "email": "fares",
+      "phone": "fares",
+      "country": "fares",
+      "password": "fares",
+      "server": "1",
+      "wallet": 1000,
+      "friends": [
+        11
+      ],
+      "purchasedGames": [],
+      "unlockedAchievements": [],
+      "notifications": [],
+      "totalScore": 0,
+      "joinDate": "2026-04-26",
+      "id": 10
+    },
+    {
+      "firstName": "amr",
+      "lastName": "amr",
+      "username": "amr",
+      "email": "amr",
+      "phone": "amr",
+      "country": "amr",
+      "password": "amr",
+      "server": "1",
+      "wallet": 1000,
+      "friends": [
+        10
+      ],
+      "purchasedGames": [],
+      "unlockedAchievements": [],
+      "notifications": [],
+      "totalScore": 0,
+      "joinDate": "2026-04-26",
+      "id": 11
+    },
+    {
+      "firstName": "ahmed",
+      "lastName": "ahmed",
+      "username": "ahmed",
+      "email": "ahmed",
+      "phone": "ahmed",
+      "country": "ahmed",
+      "password": "ahmed",
+      "server": "1",
+      "wallet": 940,
+      "friends": [
+        13
+      ],
+      "purchasedGames": [
+        1
+      ],
+      "unlockedAchievements": [],
+      "notifications": [],
+      "totalScore": 0,
+      "joinDate": "2026-04-26",
+      "id": 12,
+      "lastActive": 1777230373491,
+      "lastSeenRank": 12
+    },
+    {
+      "firstName": "mo",
+      "lastName": "mo",
+      "username": "mo",
+      "email": "mo",
+      "phone": "mo",
+      "country": "mo",
+      "password": "mo",
+      "server": "1",
+      "wallet": 1000,
+      "friends": [
+        12
+      ],
+      "purchasedGames": [],
+      "unlockedAchievements": [],
+      "notifications": [],
+      "totalScore": 0,
+      "joinDate": "2026-04-26",
+      "id": 13,
+      "lastActive": 1777230467489
+    }
+  ],
+  "friendRequests": [
+    {
+      "from": 12,
+      "to": 10
+    },
+    {
+      "from": 12,
+      "to": 11
+    },
+    {
+      "from": 13,
+      "to": 10
+    },
+    {
+      "from": 13,
+      "to": 9
+    },
+    {
+      "from": 13,
+      "to": 11
+    }
+  ],
+  "messages": [
+    {
+      "from": 13,
+      "to": 12,
+      "text": "helooo",
+      "id": 1777229152577,
+      "date": "2026-04-26T18:45:52.577Z"
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "text": "dxv",
+      "id": 1777229159675,
+      "date": "2026-04-26T18:45:59.675Z"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "name": "Call of Duty",
+      "description": "Action shooter",
+      "price": 60,
+      "releaseDate": "2023-11-10",
+      "categoryId": 1,
+      "developerId": 1,
+      "image": "/images/cod.png",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "achievements": [
+        {
+          "id": 1,
+          "achievementName": "First Kill",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "FIFA 24",
+      "description": "Football simulator",
+      "price": 70,
+      "releaseDate": "2023-09-29",
+      "categoryId": 2,
+      "developerId": 2,
+      "image": "/images/fifa.png",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "achievements": [
+        {
+          "id": 2,
+          "achievementName": "Top Scorer",
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Assassin Creed",
+      "description": "Adventure game",
+      "price": 65,
+      "releaseDate": "2023-10-05",
+      "categoryId": 3,
+      "developerId": 3,
+      "image": "/images/ac.png",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "achievements": [
+        {
+          "id": 3,
+          "achievementName": "Stealth Master",
+          "points": 30
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Elden Ring",
+      "description": "RPG open world",
+      "price": 75,
+      "releaseDate": "2022-02-25",
+      "categoryId": 4,
+      "developerId": 4,
+      "image": "/images/elden.png",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "achievements": [
+        {
+          "id": 4,
+          "achievementName": "Boss Slayer",
+          "points": 50
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Clash Royale",
+      "description": "Card strategy",
+      "price": 0,
+      "releaseDate": "2016-03-02",
+      "categoryId": 5,
+      "developerId": 5,
+      "image": "/images/clash.png",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "achievements": [
+        {
+          "id": 5,
+          "achievementName": "Champion",
+          "points": 40
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Fortnite",
+      "description": "Battle Royale",
+      "price": 0,
+      "releaseDate": "2017-07-21",
+      "categoryId": 1,
+      "developerId": 6,
+      "image": "/images/fortnite.png",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox",
+        "Switch"
+      ],
+      "achievements": [
+        {
+          "id": 6,
+          "achievementName": "Marathon",
+          "points": 25
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Skyrim",
+      "description": "Fantasy RPG",
+      "price": 50,
+      "releaseDate": "2011-11-11",
+      "categoryId": 4,
+      "developerId": 7,
+      "image": "/images/skyrim.png",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox",
+        "Switch"
+      ],
+      "achievements": [
+        {
+          "id": 7,
+          "achievementName": "Collector",
+          "points": 35
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Final Fantasy XV",
+      "description": "Adventure RPG",
+      "price": 60,
+      "releaseDate": "2016-11-29",
+      "categoryId": 4,
+      "developerId": 8,
+      "image": "/images/ffxv.png",
+      "platforms": [
+        "PC",
+        "PS5",
+        "Xbox"
+      ],
+      "achievements": [
+        {
+          "id": 8,
+          "achievementName": "Speedster",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}
